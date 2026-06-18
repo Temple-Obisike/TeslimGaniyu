@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Teslim Ganiyu State University Of Technology</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="menu-btn" onclick="openMenu()">☰</div>
+      <div class="logo">TEGAN University</div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+      <div class="close-btn" onclick="closeMenu()">✖</div>
+      <a href="index.html">About Us</a>
+      <a href="faculties.html">Faculties</a>
+      <a href="facultyComputing.html">Computing and Informatics</a>
+      <a href="facultyEngineering.html">Engineering</a>
+      <a href="facultyEnvironmentalscience.html">Environmental sciences</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <section class="hero" id="home">
+      <div class="hero-overlay">
+        <h1>Teslim Ganiyu University of Science and Technology</h1>
+        <p>Motto: Knowledge • Innovation • Impact</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="card">
+          <h2>Welcome to TEGAN</h2>
+          <p>
+            Teslim Ganiyu University of Science and Technology is dedicated to
+            providing world-class education, , innovation and practical learning
+            that prepares students for global opportunities. <br />
+            Whether you are pursuing an undergraduate degree, advancing your
+            career with postgraduate studies, or learning from anywhere through
+            our flexible online programs, you will find a supportive ecosystem
+            designed to help you thrive. Here, you will not just earn a
+            degree—you will build the critical thinking skills, practical
+            experience, and global network needed to lead in an ever-changing
+            world.Your journey toward innovation, discovery, and impact starts
+            today. Welcome to a community where your potential has no limits.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="programs">
+      <div class="container">
+        <h2>Our Achievements</h2>
+
+        <div class="stats">
+          <div class="stat about__section">
+            <img
+              src="./images/t1.jpg"
+              alt="Students graduating"
+              height="250"
+              width="180"
+              style="
+                border-radius: 10px;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+              "
+            />
+            <h3>21+</h3>
+            <p>Degree Programs</p>
+          </div>
+
+          <div class="stat about__section">
+            <img
+              src="./images/digitalmarketing.jpg"
+              alt=""
+              height="250"
+              width="180"
+              style="
+                border-radius: 10px;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+              "
+            />
+            <h3>95%</h3>
+            <p>Graduate Employability</p>
+          </div>
+
+          <div class="stat about__section">
+            <img
+              src="./images/uniscenery.jpg"
+              alt=""
+              height="250"
+              width="180"
+              style="
+                border-radius: 10px;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+              "
+            />
+            <h3>100%</h3>
+            <p>Industry Relevant Curriculum</p>
+          </div>
+        </div>
+      </div>
+      <div class="stat about__section">
+        <img
+          src="./images/2026.jpg"
+          alt="Staffs smiling"
+          height="250"
+          width="180"
+          style="border-radius: 10px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1)"
+        />
+        <h3>Top 10</h3>
+        <p>Best University <br />in the state</p>
+      </div>
+    </section>
+
+    <footer>© 2026 TEGAN University. All Rights Reserved.</footer>
+
+    <script>
+      function openMenu() {
+        document.getElementById("sidebar").classList.add("active");
+      }
+
+      function closeMenu() {
+        document.getElementById("sidebar").classList.remove("active");
+      }
+
+      document.querySelectorAll(".sidebar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          closeMenu();
+        });
+      });
+    </script>
+  </body>
+</html>

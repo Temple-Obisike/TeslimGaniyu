@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Teslim Ganiyu State University Of Technology</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="menu-btn" onclick="openMenu()">☰</div>
+      <div class="logo">TEGAN University</div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+      <div class="close-btn" onclick="closeMenu()">✖</div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="faculties.html">Faculties</a>
+      <a href="facultyComputing.html">Computing and Informatics</a>
+      <a href="facultyEngineering.html">Engineering</a>
+      <a href="facultyEnvironmentalscience.html">Environmental sciences</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <section class="hero computing-hero" id="home">
+      <div class="hero-overlay">
+        <h1>Faculty of Computing and Informatics</h1>
+        <p>Motto: Building scalable and futuristic systems</p>
+      </div>
+    </section>
+
+    <section id="computer-science" class="faculties computing__section">
+      <h1>Computer Science</h1>
+      <p class="special">
+        Focuses on software development,algorithms,artificial intelligence and
+        computing systems
+      </p>
+    </section>
+
+    <section id="Information-system" class="faculties computing__section">
+      <h1>Information System</h1>
+      <p class="special">
+        Covers computer systems,networking,database management,and IT solutions
+      </p>
+    </section>
+
+    <section id="software-engineering" class="faculties computing__section">
+      <h1>Software Engineering</h1>
+      <p class="special">
+        Trains students indesigning building,testing and maintaining software
+        applications
+      </p>
+    </section>
+
+    <section id="cyber-security" class="faculties computing__section">
+      <h1>Cyber Security</h1>
+      <p class="special">
+        Equips students with skills to protest digital systems,networks,and data
+        from cyber threats
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+
+        <p>Innovation Avenue, Ibadan, Nigeria</p>
+        <p>ganiyuteslim33@gmail.com</p>
+        <p>+234 913 348 5225</p>
+        <p>www.tegan.edu.ng</p>
+      </div>
+    </section>
+
+    <footer>© 2026 TEGAN University. All Rights Reserved.</footer>
+
+    <script>
+      function openMenu() {
+        document.getElementById("sidebar").classList.add("active");
+      }
+
+      function closeMenu() {
+        document.getElementById("sidebar").classList.remove("active");
+      }
+
+      document.querySelectorAll(".sidebar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          closeMenu();
+        });
+      });
+    </script>
+  </body>
+</html>

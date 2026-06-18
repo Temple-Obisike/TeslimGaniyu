@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Teslim Ganiyu State University Of Technology</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="menu-btn" onclick="openMenu()">☰</div>
+      <div class="logo">TEGAN University</div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+      <div class="close-btn" onclick="closeMenu()">✖</div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="faculties.html">Faculties</a>
+      <a href="facultyComputing.html">Computing and Informatics</a>
+      <a href="facultyEngineering.html">Engineering</a>
+      <a href="facultyEnvironmentalscience.html">Environmental sciences</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <section class="hero" id="home">
+      <div class="hero-overlay">
+        <h1>Teslim Ganiyu University of Science and Technology</h1>
+        <h2>Motto: Knowledge • Innovation • Impact</h2>
+        <h3>
+          At Teslim Ganiyu University of Sience and Technology (TEGAN),our
+          faculties are designed to provide students with quality
+          education,practical skills and innovative thinking necessary for
+          success in todays modern world.
+        </h3>
+      </div>
+    </section>
+
+    <section id="history" class="about__section">
+      <a href="facultyComputing.html" class="link"
+        ><h1>Faculty Of Computing and Informatics</h1></a
+      >
+      <br />
+      <p>Motto: Building scalable and futuristic systems</p>
+    </section>
+
+    <section id="vision" class="about__section">
+      <a href="facultyEngineering.html" class="link"
+        ><h1>Faculty Of Engineering</h1></a
+      >
+
+      <br />
+      <p>Motto: Dream, Design, Build, Repeat or Engineering Built to Last.</p>
+    </section>
+
+    <section id="mission" class="about__section">
+      <a href="facultyEnvironmentalscience.html" class="link"
+        ><h1>Faculty Of Environmental Sciences</h1></a
+      >
+      <br />
+      <p>Motto: Leading Discovery, Securing the Future.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+
+        <p>Innovation Avenue, Ibadan, Nigeria</p>
+        <p>ganiyuteslim33@gmail.com</p>
+        <p>+234 913 348 5225</p>
+        <p>www.tegan.edu.ng</p>
+      </div>
+    </section>
+
+    <footer>© 2026 TEGAN University. All Rights Reserved.</footer>
+
+    <script>
+      function openMenu() {
+        document.getElementById("sidebar").classList.add("active");
+      }
+
+      function closeMenu() {
+        document.getElementById("sidebar").classList.remove("active");
+      }
+
+      document.querySelectorAll(".sidebar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          closeMenu();
+        });
+      });
+    </script>
+  </body>
+</html>

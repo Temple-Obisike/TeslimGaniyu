@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>Teslim Ganiyu State University Of Technology</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="menu-btn" onclick="openMenu()">☰</div>
+      <div class="logo">TEGAN University</div>
+    </header>
+
+    <div class="sidebar" id="sidebar">
+      <div class="close-btn" onclick="closeMenu()">✖</div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="faculties.html">Faculties</a>
+      <a href="facultyComputing.html">Computing and Informatics</a>
+      <a href="facultyEngineering.html">Engineering</a>
+      <a href="facultyEnvironmentalscience.html">Environmental sciences</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <section class="hero about-hero" id="home">
+      <div class="hero-overlay">
+        <h1>Teslim Ganiyu University of Science and Technology</h1>
+        <p>Motto: Knowledge • Innovation • Impact</p>
+      </div>
+    </section>
+
+    <section id="history" class="about__section">
+      <h1>History</h1>
+      <p>
+        Established to provide world class education in science and
+        technology,TEGAN is commited to developing skilled professionlas and
+        innovators who contibutes to rational development.
+      </p>
+    </section>
+
+    <section id="vision" class="about__section">
+      <h1>Vision</h1>
+      <p>
+        To become a globally recognised center of execellence in
+        science,technology, and innovation.
+      </p>
+    </section>
+
+    <section id="mission" class="about__section">
+      <h1>Mission</h1>
+      <p>
+        To provide quality education,foster research,and promote technology
+        advancement for sustinable development.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+
+        <p>Innovation Avenue, Ibadan, Nigeria</p>
+        <p>ganiyuteslim33@gmail.com</p>
+        <p>+234 913 348 5225</p>
+        <p>www.tegan.edu.ng</p>
+      </div>
+    </section>
+
+    <footer>© 2026 TEGAN University. All Rights Reserved.</footer>
+
+    <script>
+      function openMenu() {
+        document.getElementById("sidebar").classList.add("active");
+      }
+
+      function closeMenu() {
+        document.getElementById("sidebar").classList.remove("active");
+      }
+
+      document.querySelectorAll(".sidebar a").forEach((link) => {
+        link.addEventListener("click", () => {
+          closeMenu();
+        });
+      });
+    </script>
+  </body>
+</html>
